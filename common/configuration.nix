@@ -22,7 +22,6 @@ in {
       efi.canTouchEfiVariables = true;
     };
     kernel.sysctl."kernel.sysrq" = 1;
-    initrd.systemd.enable = true;
     tmp.useTmpfs = true;
   };
 
@@ -73,8 +72,6 @@ in {
       configDir = "/home/calebh/.config/syncthing";
       dataDir = "/home/calebh";
     };
-
-    journald.extraConfig = "SystemMaxUse=1G";
 
     openssh = {
       enable = true;
