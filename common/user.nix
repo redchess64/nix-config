@@ -20,6 +20,7 @@
      pillow
     ]))
     kdePackages.kdenlive
+    lutris
 
     # CLI applications
     yt-dlp
